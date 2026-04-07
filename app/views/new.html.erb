@@ -1,0 +1,10 @@
+<h1>Student Form</h1>
+
+<%= form_with model: @student do |f| %>
+  Name: <%= f.text_field :name %><br>
+  Email: <%= f.text_field :email %><br>
+  Phone: <%= f.text_field :phone %><br>
+  Course: <%= f.text_field :course %><br>
+
+  <%= f.submit %>
+<% end %>
